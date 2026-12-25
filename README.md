@@ -9,6 +9,7 @@ Small designs with SystemVerilog testbenches for freshers who want to practise D
 | `01_counter` | 4-bit counter | reset, enable, wrap around |
 | `02_fifo` | 8x8 synchronous FIFO | scoreboard, full and empty |
 | `03_alu` | 8-bit ALU | corner cases, random tests |
+| `04_hidden_bug_multiplier` | 4-bit multiplier with one hidden bug | random tests, coverage |
 
 ## How to run
 
@@ -20,6 +21,8 @@ Install [Icarus Verilog](https://steveicarus.github.io/iverilog/), then:
 ```
 
 Use `counter`, `fifo` or `alu`.
+
+`04_hidden_bug_multiplier` has its own steps in [its README](04_hidden_bug_multiplier/README.md).
 
 ## How to practise
 
